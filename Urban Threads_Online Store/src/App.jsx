@@ -1,10 +1,11 @@
 import { Routes, Route } from "react-router-dom";
+import Navbar from "./components/Navbar";
 import HomePage from "./pages/HomePage";
 
 function App() {
   return (
     <>
-      <h1>Urban Threads</h1>
+      <Navbar />
       <Routes>
         <Route path="/" element={<HomePage />} />
       </Routes>
