@@ -3,10 +3,10 @@ import { User, House, ShoppingBag } from "lucide-react";
 import logo from "../assets/Urban_Threads_Logo.png";
 
 const categoryLinks = [
-  { label: "Shoes", id: "sneakers" },
-  { label: "Accessories", id: "accessories" },
-  { label: "Hoodies", id: "hoodies" },
-  { label: "T-Shirts", id: "t-shirts" },
+  { label: "shoes", id: "sneakers" },
+  { label: "accessories", id: "accessories" },
+  { label: "hoodies", id: "hoodies" },
+  { label: "t-shirts", id: "t-shirts" },
 ];
 
 export default function Navbar() {
