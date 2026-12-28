@@ -177,3 +177,78 @@ textarea {
   object-fit: cover;
   display: block;
 }
+
+/* categories section  */
+
+.mosaic {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem 1.5rem;
+  align-items: start;
+  margin-bottom: 4rem;
+}
+
+.mosaic-card {
+  display: block;
+}
+
+.mosaic-card img {
+  width: 100%;
+  object-fit: cover;
+  display: block;
+  transition: opacity 0.2s;
+}
+.mosaic-card:hover img {
+  opacity: 0.85;
+}
+
+.mosaic-card span {
+  display: block;
+  margin-top: 0.5rem;
+  font-size: 0.85rem;
+}
+
+/* categories section positioning*/
+.card-shoes img {
+  aspect-ratio: 1 / 1.1;
+}
+
+.card-accessories {
+  margin-top: 4rem;
+}
+.card-accessories img {
+  aspect-ratio: 1 / 1;
+}
+.card-tshirts img {
+  aspect-ratio: 3 / 4;
+}
+.card-hoodies {
+  grid-column: span 2;
+}
+.card-hoodies img {
+  aspect-ratio: 16 / 10;
+}
+.card-all {
+  margin-top: 2rem;
+}
+.card-all img {
+  aspect-ratio: 3 /4;
+}
+
+/* inrto section  */
+.intro {
+  text-align: center;
+  max-width: 600px;
+  margin: 4rem auto;
+}
+.intro h2 {
+  font-size: 1.8rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+.intro p {
+  font-size: 0.9rem;
+  line-height: 1.7rem;
+  color: #444;
+}
