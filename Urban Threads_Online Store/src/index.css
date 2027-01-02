@@ -370,3 +370,31 @@ textarea {
 .carousel-track .product-card img {
   aspect-ratio: 3 / 4;
 }
+
+/* carousel view more  */
+.view-more {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin: 0 0 3rem;
+  background: none;
+  border: none;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.carousel-extra {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows 0.6s ease;
+}
+.carousel-extra.open {
+  grid-template-rows: 1fr;
+}
+.carousel-extra-inner {
+  overflow: hidden;
+}
+.view-more:hover {
+  opacity: 0.6;
+}
