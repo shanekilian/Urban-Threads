@@ -1,6 +1,7 @@
 import Hero from "../components/Hero";
 import IntroSection from "../components/IntroSection";
 import CategoryMosaic from "../components/CategoryMosaic";
+import CategoryCarousels from "../components/CategoryCarousels";
 
 export default function HomePage() {
   return (
@@ -8,6 +9,7 @@ export default function HomePage() {
       <Hero />
       <IntroSection />
       <CategoryMosaic />
+      <CategoryCarousels />
     </>
   );
 }

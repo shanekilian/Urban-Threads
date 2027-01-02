@@ -340,3 +340,33 @@ textarea {
   opacity: 1;
   border-bottom-color: #111;
 }
+
+/* carousel */
+.carousel {
+  margin-bottom: 3rem;
+}
+.carousel-title {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin-bottom: 1rem;
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+.carousel-title:hover {
+  opacity: 0.6;
+}
+.carousel-track {
+  display: flex;
+  gap: 1.25rem;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  padding-bottom: 1rem;
+}
+.carousel-track .product-card {
+  flex: 0 0 240px;
+  scroll-snap-align: start;
+}
+.carousel-track .product-card img {
+  aspect-ratio: 3 / 4;
+}
