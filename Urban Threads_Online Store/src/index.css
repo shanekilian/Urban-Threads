@@ -262,15 +262,46 @@ textarea {
 }
 .product-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  grid-template-columns: repeat(3, 1fr);
   gap: 2rem 1.5rem;
+  align-items: start;
 }
 
 .product-card img {
   width: 100%;
-  aspect-ratio: 3 / 4;
   object-fit: cover;
   display: block;
+}
+
+.product-grid .product-card:nth-child(5n + 1) img {
+  aspect-ratio: 4 / 5;
+}
+.product-grid .product-card:nth-child(5n + 2) {
+  margin-top: 4rem;
+}
+.product-grid .product-card:nth-child(5n + 2) img {
+  aspect-ratio: 1 / 1;
+}
+
+.product-grid .product-card:nth-child(5n + 3) {
+  margin-top: 2rem;
+}
+.product-grid .product-card:nth-child(5n + 3) img {
+  aspect-ratio: 3 / 4;
+}
+
+.product-grid .product-card:nth-child(5n + 4) {
+  grid-column: span 2;
+}
+.product-grid .product-card:nth-child(5n + 4) img {
+  aspect-ratio: 16 / 10;
+}
+
+.product-grid .product-card:nth-child(5n) {
+  margin-top: 3rem;
+}
+.product-grid .product-card:nth-child(5n) img {
+  aspect-ratio: 3 / 4;
 }
 
 .product-card h3 {
