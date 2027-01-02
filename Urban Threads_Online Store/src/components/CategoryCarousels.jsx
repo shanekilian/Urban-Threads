@@ -51,7 +51,7 @@ export default function CategoryCarousels() {
         className="view-more"
         onClick={() => setShowAll((prev) => !prev)}
       >
-        {showAll ? "View less" : "View more"}
+        {showAll ? "view less" : "view more"}
         {showAll ? (
           <ChevronsUp size={18} strokeWidth={1.25} />
         ) : (
